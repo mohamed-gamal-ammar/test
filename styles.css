@@ -1,0 +1,345 @@
+/* الألوان الأساسية */
+:root {
+    --primary-color: #5D4037; /* بني غامق للقهوة */
+    --secondary-color: #A1887F; /* بني فاتح دافئ */
+    --accent-color: #FFC107; /* لون ذهبي/أصفر لتمييز الأزرار */
+    --background-light: #F7F5F0; /* خلفية فاتحة تشبه الكريمة */
+    --background-dark: #3E2723; /* خلفية الأقسام الداكنة */
+    --text-light: #ffffff;
+    --text-dark: #333333;
+}
+
+/* التنسيق الأساسي */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    direction: rtl;
+    text-align: right;
+}
+
+/* الأقسام العامة */
+.section {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    right: 50%;
+    transform: translateX(50%);
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* الخلفيات الداكنة */
+.dark-bg {
+    background-color: var(--background-dark);
+    color: var(--text-light);
+}
+
+.dark-bg h2 {
+    color: var(--text-light);
+}
+
+/* شريط التنقل (Navbar) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    padding: 15px 5%;
+    color: var(--text-light);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+/* تنسيق صورة اللوجو */
+.logo-img {
+    height: 60px; /* <--- قم بتعديل هذه القيمة لضبط حجم اللوجو */
+    width: auto; /* يحافظ على نسبة الأبعاد الأصلية للصورة */
+    margin-left: 10px; /* مسافة بين اللوجو واسم المكان */
+    border-radius: 50%; /* لجعل اللوجو دائرياً */
+}
+
+.nav-links li a {
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+.nav-links li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.cart-icon {
+    font-size: 1.2em;
+    margin-right: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.cart-icon #cart-count {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    font-size: 0.8em;
+    border-radius: 50%;
+    padding: 2px 6px;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+/* القسم الرئيسي (Hero Section) */
+.hero-section {
+    background: url('hero_bg.jpg') no-repeat center center/cover;/*
+    background-color: var(--secondary-color);*/
+    color: var(--text-light);
+    text-align: center;
+    padding: 150px 20px;
+    margin-top: -1px;
+    /* يمكنك إضافة تراكب لوني (overlay) لتحسين وضوح النص فوق الصورة */
+    position: relative; /* مهم ليعمل التراكب بشكل صحيح */
+    z-index: 1; /* لجعل المحتوى فوق التراكب */
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+}
+/* إنشاء طبقة تراكب شبه شفافة فوق الصورة */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* تراكب أسود بنسبة شفافية 40% */
+    z-index: -1; /* لجعل التراكب تحت النص مباشرة */
+}
+
+.hero-section p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+    background-color: #FFD54F;
+    transform: translateY(-2px);
+}
+
+/* تصميم المنتجات (Product Grid) */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.product-item {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.product-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.product-item h4 {
+    color: var(--primary-color);
+    margin: 15px 0 5px;
+}
+
+.product-item .price {
+    font-weight: bold;
+    color: #E64A19; /* لون سعر مميز */
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+
+/* أزرار الإجراءات (Actions) */
+.product-actions {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.fav-btn {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    color: var(--secondary-color);
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.fav-btn:hover, .fav-btn.active {
+    color: #E91E63; /* لون أحمر للمفضلة */
+}
+
+/* التحكم في الكمية */
+.quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--secondary-color);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.quantity-btn {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.quantity-btn:hover {
+    background-color: #8D6E63;
+}
+
+.quantity-value {
+    padding: 0 15px;
+    font-weight: bold;
+}
+
+.add-to-cart-btn {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #4E342E;
+}
+
+/* تنسيق الخدمات/البطاقات */
+.service-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.service-cards .card {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    text-align: center;
+    border-bottom: 5px solid var(--accent-color);
+}
+
+.service-cards .card h3 {
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+/* نموذج التواصل */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid var(--secondary-color);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: var(--text-dark);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* تذييل الصفحة */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-links i {
+    font-size: 1.5em;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.social-links i:hover {
+    color: var(--accent-color);
+}

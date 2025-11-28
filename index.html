@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civet Coffee - متجر ومساحات عمل</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo.jpg" alt="Civet Coffee Logo" class="logo-img">
+            <span>Civet Coffee</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#menu">القائمة</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+            <li class="cart-icon"><i class="fas fa-shopping-basket"></i> <span id="cart-count">0</span></li>
+        </ul>
+    </nav>
+
+    <header class="hero-section">
+        <h1>Civet Coffee: حيث يلتقي الإلهام بالطعم الأصيل</h1>
+        <p>مساحة عملك الهادئة ومحطتك الأولى لأجود أنواع القهوة والمشروبات المنعشة.</p>
+        <a href="#menu" class="cta-button">تصفح القائمة الآن</a>
+    </header>
+
+    <section id="about" class="section">
+        <h2>من نحن</h2>
+        <p>نحن لا نبيع القهوة فقط، بل نقدم تجربة متكاملة. 'Civet Coffee' هو المكان المثالي للتركيز والإنتاجية، حيث نوفر لك مساحات عمل مريحة مع أجود مشروبات القهوة المعدة بحب وشغف.</p>
+    </section>
+
+    <section id="menu" class="section menu-section">
+        <h2>قائمة المشروبات والمنتجات</h2>
+        
+        <h3>المشروبات الساخنة</h3>
+        <div class="product-grid" data-category="hot">
+            <div class="product-item" data-price="55">
+                <img src="esp.jpg"  alt="إسبريسو">
+                <h4>إسبريسو كلاسيك</h4><p class="price">55 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="إسبريسو"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+ <div class="product-item" data-price="60">
+                <img src="ss.jpg" alt="كابوتشينو">
+                <h4>كابوتشينو</h4><p class="price">60 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="كابوتشينو"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-pri
+            <div class="product-item" data-price="60">
+                <img src="latte.jpg" alt="لاتيه ساخن">
+                <h4>لاتيه</h4><p class="price">60 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="كابوتشينو"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-price="70">
+                <img src="mocha.jpg" alt="موكا">
+                <h4>موكا ساخن</h4><p class="price">70 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="موكا"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-price="50">
+                <img src="tea.jpg" alt="شاي">
+                <h4>شاي (أخضر/أسود)</h4><p class="price">50 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="شاي"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-price="80">
+                <img src="qhuah.jpg" alt="قهوة خاصة">
+                <h4>قهوة Civet الخاصة</h4><p class="price">80 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="قهوة Civet"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+        </div>
+
+        <h3>المشروبات الباردة</h3>
+        <div class="product-grid" data-category="cold">
+            <div class="product-item" data-price="70">
+                <img src="s.jpg" alt="آيس لاتيه">
+                <h4>آيس لاتيه</h4><p class="price">70 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="آيس لاتيه"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-price="75">
+                <img src="ice.jpg" alt="كولد برو">
+                <h4>كولد برو (Cold Brew)</h4><p class="price">75 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="كولد برو"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-price="85">
+                <img src="ssdd.jpg" alt="فرابيه">
+                <h4>فرابيه شوكولاتة</h4><p class="price">85 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="فرابيه"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-price="60">
+                <img src="icec.jpg" alt="موهيتو">
+                <h4>موهيتو توت</h4><p class="price">60 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="موهيتو"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-price="65">
+                <img src="v.jpg" alt="ميلك شيك">
+                <h4>ميلك شيك فانيليا</h4><p class="price">65 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="ميلك شيك"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+            <div class="product-item" data-price="55">
+                <img src="orange.jpg" alt="عصير برتقال">
+                <h4>عصير برتقال طازج</h4><p class="price">55 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="عصير برتقال"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+        </div>
+
+        <h3>سلطات الفواكه والوجبات الخفيفة</h3>
+        <div class="product-grid" data-category="fruit">
+             <div class="product-item" data-price="60">
+                <img src="fruit_salad.jpg" alt="سلطة فواكه">
+                <h4>سلطة فواكه موسمية</h4><p class="price">60 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="سلطة فواكه"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+             <div class="product-item" data-price="45">
+                <img src="ba.jpg" alt="كرواسون">
+                <h4>كرواسون جبنة</h4><p class="price">45 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="كرواسون"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+             <div class="product-item" data-price="75">
+                <img src="zabady.jpg" alt="زبادي">
+                <h4>زبادي بالشوفان والمكسرات</h4><p class="price">75 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="زبادي"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+             <div class="product-item" data-price="40">
+                <img src="mafun.jpg" alt="مافين">
+                <h4>مافين شوكولاتة</h4><p class="price">40 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="مافين"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+             <div class="product-item" data-price="90">
+                <img src="b.jpg" alt="ساندويتش">
+                <h4>ساندويتش ديك رومي</h4><p class="price">90 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="ساندويتش"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+             <div class="product-item" data-price="70">
+                <img src="cake.jpg" alt="حلويات">
+                <h4>كيكة اليوم</h4><p class="price">70 جنيه</p>
+                <div class="product-actions"><button class="fav-btn"><i class="far fa-heart"></i></button><div class="quantity-control"><button class="quantity-btn decrease-btn">-</button><span class="quantity-value">1</span><button class="quantity-btn increase-btn">+</button></div><button class="add-to-cart-btn" data-name="كيكة"><i class="fas fa-shopping-cart"></i> أضف</button></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section dark-bg">
+        <h2>خدماتنا (مساحات العمل)</h2>
+        <div class="service-cards">
+            <div class="card">
+                <h3>مساحات عمل مشتركة</h3>
+                <p>بيئة محفزة ومرنة للعمل الحر والاجتماعات غير الرسمية.</p>
+            </div>
+            <div class="card">
+                <h3>قاعات اجتماعات خاصة</h3>
+                <p>احجز غرفة مجهزة بالكامل لضمان خصوصية اجتماعاتك وورش عملك.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section dark-bg">
+        <h2>تواصل معنا</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="الاسم الكامل" required>
+            <input type="email" placeholder="البريد الإلكتروني" required>
+            <textarea placeholder="رسالتك..." rows="5" required></textarea>
+            <button type="submit" class="cta-button">إرسال الرسالة</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Civet Coffee. جميع الحقوق محفوظة.</p>
+        <div class="social-links">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
